@@ -1,0 +1,81 @@
+[{
+    "id": "1",
+    "nombre": "Cafetería Martinez",
+    "categoria": "Desarrollo Web",
+    "descripcion": "Desarrollo de un menú digital para la cafetería y un enlace a las promociones.",
+    "tecnologias": [
+        "HTML",
+        "CSS"
+    ],
+    "imagen": "/fotos/mockupMartinez.webp",
+    "tipo": "desarrollo",
+    "link": "https://github.com/nataliagentili-ng/frontTalento"
+},
+{
+      "id": "2",
+      "nombre": "Fragancias de Mujer",
+      "categoria": "Desarrollo Web",
+      "descripcion": "Desarrollo de una tienda online de fragancias con catálogo de productos y carrito de compras.",
+      "tecnologias": [
+        "HTML",
+        "CSS",
+        "React",
+        "API REST"
+    ],
+      "imagen": "/fotos/mockupFragancias.jpg",
+      "tipo": "desarrollo",
+      "link": "https://github.com/nataliagentili-ng/frontTalento"
+},
+{
+     "id": "3",
+     "nombre": "Hogar para peluditos",
+     "categoria": "Desarrollo Web",
+     "descripcion": "Desarrollo de una página web para rescatar mascotas de la calle y buscarles un hogar.",
+     "tecnologias": [
+        "HTML",
+        "CSS",
+        "React"
+    ],
+     "imagen": "/fotos/mockupPeluditos.webp",
+      "tipo": "desarrollo",
+     "link": "https://github.com/nataliagentili-ng/frontTalento"
+},
+{
+      "id": "4",
+     "nombre": "Modus",
+     "categoria": "Diseño UX/UI",
+     "descripcion": " Surge a partir de las dificultades que muchas personas encuentran al resolver operaciones y problemas matemáticos simples. Por eso, propone un aprendizaje progresivo, comenzando por conceptos básicos y utilizando ejemplos prácticos relacionados con actividades diarias. Además, incorpora incentivos y pequeñas actividades para mantener la motivación y el interés de los usuarios.",
+     "tecnologias": [
+        "Google Forms",
+        "UI Design",
+        "Figma"
+    ],
+     "imagen": "/fotos/Modus.png",
+     "tipo": "diseno"
+},
+{
+      "id": "5",
+      "nombre": "Agenda Musical",
+      "categoria": "Diseño UX/UI",
+      "descripcion": "Aplicación diseñada para conectar personas con gustos musicales similares y facilitar la organización de salidas grupales. A partir de un evento musical, permite conocer información sobre el recital y acceder a un chat con otros usuarios que siguen al mismo artista. De esta manera, busca fomentar la interacción entre personas y facilitar que puedan compartir la experiencia de asistir a un evento.",
+      "tecnologias": [
+        "UX Design",
+        "UI Design",
+        "Figma"
+    ],
+      "imagen": "/fotos/AgendaMusical 1.jpg",
+      "tipo": "diseno"
+},
+{
+      "id": "6",
+      "nombre": "Espacio Salud",
+      "categoria": "Diseño UX/UI",
+      "descripcion": "Propuesta digital que busca centralizar la gestión de turnos médicos, documentación e información de salud en un solo lugar. Está pensada para personas que tienen dificultades para organizar y acceder a sus datos médicos, evitando que la información y los documentos se encuentren dispersos en distintos espacios.",
+      "tecnologias": [
+        "UX Design",
+        "UI Design",
+        "Figma"
+    ],
+      "imagen": "/fotos/EspacioSalud.png",
+      "tipo": "diseno"
+}]

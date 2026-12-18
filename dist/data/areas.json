@@ -1,0 +1,22 @@
+[
+    {
+      "id": "1",
+      "icono": "✳",
+      "titulo": "Desarrollo Web",
+      "descripcion":
+        "Creo sitios web modernos, funcionales y adaptables a las necesidades de cada proyecto.",
+      "tecnologias": ["HTML", "CSS", "JavaScript", "React"],
+      "enlace": "/desarrollo-web",
+      "clase": "web"
+    },
+    {
+      "id": "2",
+      "icono": "✦",
+      "titulo": "Diseño UX/UI",
+      "descripcion":
+        "Diseño experiencias digitales intuitivas, atractivas y centradas en las personas usuarias de la app.",
+      "tecnologias": ["UX Research", "UI Design", "Figma"],
+      "enlace": "/ux-ui",
+      "clase": "ux"
+    }
+  ]
