@@ -150,7 +150,6 @@ function Chatbot() {
         <h2>Hablemos de <span>tu proyecto</span></h2>
         <p>Estoy acá para ayudarte a dar el primer paso.</p>
       </div>
-
       <div className="chatbot-window">
         <div className="chatbot-top">
           <h3 className="hero-tag">✦ Nati Bot</h3>

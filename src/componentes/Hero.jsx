@@ -21,7 +21,7 @@ function Hero() {
           <a href="#proyectos" className="btn-secondary">
             Ver mis proyectos
           </a>
-           <img className="hero-link-icon" src="fotos/github (2).png" alt="GitHub"></img>
+         <img className="hero-link-icon" src="fotos/github (2).png" alt="GitHub"></img>
           <img className="hero-link-icon" src="fotos/behance.png" alt="GitHub"></img>
           <img className="hero-link-icon" src="fotos/linkedin.png" alt="GitHub"></img>
         </div>
