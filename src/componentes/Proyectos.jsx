@@ -49,9 +49,18 @@ function Proyectos() {
       <div className="proyectos-link">
         <div className="proyectos-link-text">
           <p>¿Querés conocer todos mis trabajos?</p>
-          <img className="proyectos-link-icon" src="fotos/github (2).png" alt="GitHub"></img>
-          <img className="proyectos-link-icon" src="fotos/behance.png" alt="Behance"></img>
-          <img className="proyectos-link-icon" src="fotos/linkedin.png" alt="LinkedIn"></img>
+           <a href="https://github.com/nataliagentili-ng"
+            target="_blank" rel="noreferrer">
+            <img className="hero-link-icon" src="fotos/github (2).png" alt="GitHub"></img>
+          </a>
+          <a href="https://www.behance.net/nataliagentili"
+            target="_blank" rel="noreferrer">
+            <img className="hero-link-icon" src="fotos/behance.png" alt="GitHub"></img>
+          </a>
+          <a href="https://www.linkedin.com/in/nataliagentili"
+            target="_blank" rel="noreferrer">
+            <img className="hero-link-icon" src="fotos/linkedin.png" alt="GitHub"></img>
+          </a>
         </div>
         <a href="#areas">
           Explorar mis áreas de trabajo ↗

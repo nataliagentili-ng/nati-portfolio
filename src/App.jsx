@@ -5,6 +5,7 @@ import Areas from "./componentes/Areas";
 import Proyectos from "./componentes/Proyectos";
 import SobreMi from "./componentes/SobreMi";
 import Chatbot from "./componentes/Chatbot";
+import Footer from "./componentes/Footer";
 import "./App.css";
 
 function App() {
@@ -18,6 +19,7 @@ function App() {
         <SobreMi/>
         <Chatbot/>
       </main>
+      <Footer/>
     </>
   );
 }

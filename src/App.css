@@ -2,7 +2,7 @@
 @import url('https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700;800&family=Space+Grotesk:wght@400;500;600;700&display=swap');
 
 :root {
-  --primary: #5D07B3;/*#8655E8;*/
+  --primary: #5203a0;/*#8655E8;*/
   --pink: #ED78B5;
   --lavender: #DCCFFF;
   --background: #f3f1f8;
@@ -759,4 +759,70 @@ body {
     .chatbot-input input {
         font-size: 0.85rem;
     }
+}
+
+.footer {
+  background:var(--primary);
+  color: #FFFFFF;
+  padding: 45px 8% 20px;
+}
+
+.footer-contenido {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  gap: 30px;
+  flex-wrap: wrap;
+  padding-bottom: 30px;
+}
+
+.footer-marca h2 {
+  font-size: 2rem;
+  margin: 0 0 10px;
+}
+
+.footer-marca h2 span {
+  color: #DCCFFF;
+}
+
+.footer-marca p {
+  color: #D5CDDF;
+  max-width: 500px;
+  line-height: 1.6;
+}
+
+.footer-links,
+.footer-redes {
+  display: flex;
+  gap: 20px;
+  flex-wrap: wrap;
+}
+
+.footer a {
+  color: #FFFFFF;
+  text-decoration: none;
+  transition: color 0.3s;
+}
+
+.footer a:hover {
+  color: #DCCFFF;
+}
+
+.footer-copy {
+  border-top: 1px solid #625A70;
+  padding-top: 18px;
+  text-align: center;
+  color: #BDB4CC;
+  font-size: 0.85rem;
+}
+
+.footer-copy p {
+  margin: 0;
+}
+
+@media (max-width: 650px) {
+  .footer-contenido {
+    flex-direction: column;
+    align-items: flex-start;
+  }
 }
